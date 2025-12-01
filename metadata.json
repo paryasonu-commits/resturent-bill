@@ -1,0 +1,7 @@
+{
+  "name": "RestoBill Pro",
+  "description": "A comprehensive restaurant billing and management system with Bluetooth printing support, sales reporting, and data backup.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
